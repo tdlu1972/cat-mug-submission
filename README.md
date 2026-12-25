@@ -1,5 +1,9 @@
 # The Cat Clearly Did Not Knock Over That Mug
 
+[![make.fun entry](https://make.fun/badge/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22.svg)](https://make.fun/bounty/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22)
+[![rank](https://make.fun/badge/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22/tdlu1972/cat-mug-submission/rank.svg)](https://make.fun/bounty/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22/leaderboard)
+[![reward](https://make.fun/badge/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22/tdlu1972/cat-mug-submission/reward.svg)](https://make.fun/bounty/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22)
+
 An original entry for make.fun's "The Cat Clearly Did Not Knock Over That Mug".
 
 A ginger-and-white cat sits beside a toppled mug, whistling and studying the
